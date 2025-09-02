@@ -4,7 +4,7 @@
 This project demonstrates **growth accounting** using **PostgreSQL bitwise operations** to store and analyze user activity with minimal storage and maximum query speed.
 
 ## 🚀 Why This Project Stands Out
-
+- **Production Grade**
 - **Business-Driven Data Engineering**  
   - Directly answers executive questions about **engagement, retention, and growth**.  
   - Helps product managers, growth teams, and finance teams make **faster decisions**.
