@@ -63,3 +63,4 @@ This project demonstrates **growth accounting** using **PostgreSQL bitwise opera
 - **Recruiter-Friendly:** Showcases advanced SQL, data engineering, and analytics skills in a single project.  
 
 ---
+<img width="1512" height="982" alt="Screenshot 2025-09-02 at 4 11 20 PM" src="https://github.com/user-attachments/assets/b65a6048-b06d-460f-b753-f98114f940e6" />
